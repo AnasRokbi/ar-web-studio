@@ -166,6 +166,6 @@ Only deploy when the user asks: it publishes the client's site.
 | Netlify | Free tier allows commercial sites, with monthly limits | Connect the repo in the Netlify dashboard |
 | Vercel | Hobby (free) plan is for personal, non-commercial use; client work needs Pro | Connect the repo |
 
-Deploy by connecting the Git repository in the host's dashboard, which the user signs in to themselves. Don't run a host's command-line deploy tool: it uses the account credentials stored on the user's machine. If the user wants command-line deploys, let them set it up and run it.
+Deploy by connecting the Git repository in the host's dashboard, which the user signs in to themselves. Don't run a host's command-line deploy tool: it signs in with the account saved on the user's machine. If the user wants command-line deploys, let them set it up and run it.
 
 Check current terms on the host's pricing page before recommending; they change. Then point the client's domain via the host's DNS instructions and confirm HTTPS works.

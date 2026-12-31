@@ -64,9 +64,9 @@ Start from these and cut anything without real content behind it.
 | Type | Sections (in order) |
 |---|---|
 | Restaurant / café | Hero (signature dish or space) · Menu highlights + full menu · Atmosphere gallery · Reviews · Hours & location · Reserve/order CTA |
-| Clinic / medical | Hero (reassurance + book) · Services · Doctors/team with credentials · Why us (real facts) · Reviews · Insurance/prices if any · Location & hours · Booking |
+| Clinic / medical | Hero (reassurance + book) · Services · Doctors/team with qualifications · Why us (real facts) · Reviews · Insurance/prices if any · Location & hours · Booking |
 | Salon / spa / gym | Hero · Services & prices · Results/gallery · Team · Offers · Reviews · Booking & location |
-| Law / consulting / office | Hero (who you help + contact) · Practice areas · Approach · Team · Cases/credentials (no confidential details) · FAQ · Contact |
+| Law / consulting / office | Hero (who you help + contact) · Practice areas · Approach · Team · Cases/qualifications (no confidential details) · FAQ · Contact |
 | Shop / local store | Hero · Featured products/categories · Why buy here · Reviews · Delivery/visit info · WhatsApp order |
 | Contractor / home services | Hero · Services · Before/after projects · Process · Service area · Reviews · Quote request |
 

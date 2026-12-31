@@ -20,7 +20,7 @@ Most website skills treat Arabic as an afterthought: an English layout flipped w
 
 | Phase | What happens |
 |---|---|
-| 1. Intake | Asks for the specific facts in one message, and gives you a ready-to-forward WhatsApp questionnaire for your client. Never invents reviews, prices, credentials or statistics; missing content becomes clearly marked placeholders. |
+| 1. Intake | Asks for the specific facts in one message, and gives you a ready-to-forward WhatsApp questionnaire for your client. Never invents reviews, prices, qualifications or statistics; missing content becomes clearly marked placeholders. |
 | 2. Setup | One folder per client, with an `AGENTS.md` (plus a one-line `CLAUDE.md` importing it) that becomes the project's memory for future edits in either tool. |
 | 3. Design direction | Combines your installed design skills, checks their suggestions against Arabic rules and the brief, explains what it kept and overrode, and **waits for your approval**. |
 | 4. Build | Astro + Tailwind static site, real content first, one-tap WhatsApp/call/booking on mobile, one restrained motion moment, local SEO. |

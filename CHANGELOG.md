@@ -5,9 +5,9 @@
 - Pinned every package in the setup commands (create-astro, Tailwind, sitemap, motion, Fontsource) for reproducible builds; Tailwind and the sitemap are now wired by hand instead of `astro add`.
 - Use the project's own `npm run` scripts instead of `npx`.
 - ui-ux-pro-max is located from its own skill instructions instead of searching agent config folders (which also hold login files).
-- Added a plugin icon (`.claude-plugin/icon.png`).
+- Added a plugin icon for the directory listing.
 - The social preview source HTML moved from the repository to the v0.4.1 release assets.
-- Deployment goes through the host's dashboard; the skill no longer runs command-line deploy tools that use credentials stored on the user's machine.
+- Deployment goes through the host's dashboard; the skill no longer runs command-line deploy tools that sign in with the user's saved accounts.
 
 ## 0.4.0 (2026-12-31)
 

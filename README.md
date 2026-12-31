@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://naja7labs.com"><img src="docs/images/naja7labs-logo.png" width="88" alt="naja7labs logo"></a>
+</p>
+
 # ar-web-studio
 
 **An Arabic-first website studio for Claude Code and OpenAI Codex, by [naja7labs](https://naja7labs.com).** · [اقرأ بالعربية](README.ar.md)
@@ -120,8 +124,13 @@ Issues and pull requests are welcome, especially from people who build sites for
 
 ## About naja7labs
 
-ar-web-studio is designed and maintained by **[naja7labs](https://naja7labs.com)**: digital products, software development and AI solutions. Need a website or an AI automation built for your business? Visit [naja7labs.com](https://naja7labs.com).
+<a href="https://naja7labs.com"><img src="docs/images/naja7labs-logo.png" width="56" align="left" alt="naja7labs"></a>
+
+ar-web-studio is designed and maintained by **[naja7labs](https://naja7labs.com)**. naja7labs builds fast, secure websites, platforms and AI products with native Arabic and English support: websites, fixes for speed and security, e-commerce, AI and automation, systems and integrations, and mobile apps, with a price and delivery date upfront.
+
+Have an idea? Let's talk: [naja7labs.com](https://naja7labs.com)
+<br clear="left">
 
 ## License
 
-[MIT](LICENSE) © naja7labs
+[MIT](LICENSE) © naja7labs. The naja7labs name and logo are trademarks of naja7labs and are not covered by the MIT license.

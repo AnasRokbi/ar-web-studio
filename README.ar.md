@@ -1,5 +1,9 @@
 <div dir="rtl">
 
+<p align="center">
+  <a href="https://naja7labs.com"><img src="docs/images/naja7labs-logo.png" width="88" alt="شعار naja7labs"></a>
+</p>
+
 # ar-web-studio
 
 **استوديو مواقع عربي أولاً لـ Claude Code وOpenAI Codex، من تصميم [naja7labs](https://naja7labs.com).** · [Read in English](README.md)
@@ -139,10 +143,15 @@ Build a bilingual Arabic/English site for a law firm in Dubai
 
 ## عن naja7labs
 
-صمّمت **[naja7labs](https://naja7labs.com)** هذه المهارة وتتولى تطويرها: منتجات رقمية، وتطوير برمجيات، وحلول ذكاء اصطناعي. تحتاج موقعاً أو أتمتة بالذكاء الاصطناعي لنشاطك؟ زر [naja7labs.com](https://naja7labs.com).
+<a href="https://naja7labs.com"><img src="docs/images/naja7labs-logo.png" width="56" align="right" alt="naja7labs"></a>
+
+صمّمت **[naja7labs](https://naja7labs.com)** هذه المهارة وتتولى تطويرها. نبني مواقع ومنصات وتطبيقات ذكاء اصطناعي سريعة وآمنة، بدعم أصلي للعربية والإنجليزية: مواقع الويب، وإصلاح وتسريع وأمان، ومتاجر إلكترونية، وذكاء اصطناعي وأتمتة، وأنظمة وتكاملات، وتطبيقات الجوال، بسعر وموعد تسليم واضحين.
+
+لديك فكرة؟ لنتحدث: [naja7labs.com](https://naja7labs.com)
+<br clear="right">
 
 ## الرخصة
 
-[MIT](LICENSE) © naja7labs
+[MIT](LICENSE) © naja7labs. اسم naja7labs وشعارها علامتان خاصتان بها، ولا تشملهما رخصة MIT.
 
 </div>

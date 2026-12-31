@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1 (2026-12-31)
+
+- Pinned every package in the setup commands (create-astro, Tailwind, sitemap, motion, Fontsource) for reproducible builds; Tailwind and the sitemap are now wired by hand instead of `astro add`.
+- Use the project's own `npm run` scripts instead of `npx`.
+- Deployment goes through the host's dashboard; the skill no longer runs command-line deploy tools that use credentials stored on the user's machine.
+
 ## 0.4.0 (2026-12-31)
 
 - **Works in OpenAI Codex as well as Claude Code.** Same Agent Skills folder; install paths for both documented (`~/.claude/skills`, `~/.agents/skills`, older `~/.codex/skills`).

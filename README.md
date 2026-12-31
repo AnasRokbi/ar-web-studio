@@ -116,7 +116,7 @@ skills/ar-web-studio/
 
 ## Status
 
-Version 0.4.0. Tested end to end on two fictional builds (an Arabic restaurant site and a bilingual dental clinic site), and every issue those tests found was written back into the skill. Feedback from real client projects is the next step. See [CHANGELOG.md](CHANGELOG.md).
+Version 0.4.1. Tested end to end on two fictional builds (an Arabic restaurant site and a bilingual dental clinic site), and every issue those tests found was written back into the skill. Feedback from real client projects is the next step. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Contributing
 

@@ -9,7 +9,7 @@
       "name": "ar-web-studio",
       "source": "./",
       "description": "Arabic-first website studio: premium client websites with proper Arabic/RTL and bilingual SEO.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "design",
       "tags": [
         "arabic",

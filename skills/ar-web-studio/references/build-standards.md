@@ -14,20 +14,35 @@
 
 ## 1. Project setup commands
 
-Run inside the client folder. Everything installs locally into `node_modules`.
+Run inside the client folder. Everything installs locally into `node_modules`. Versions are pinned so every build is reproducible; they were current on 2026-12-31. Use newer versions only after checking their release notes, and keep the Tailwind packages on the same version.
 
 ```bash
-npm create astro@latest site -- --template minimal --install --no-git --skip-houston --yes
+npm create astro@5.3.3 site -- --template minimal --install --no-git --skip-houston --yes
 cd site
 npm install            # run it anyway: the installer's own install step can fail silently
-npx astro add tailwind --yes
-npx astro add sitemap --yes
-npm install motion
-# fonts via Fontsource; check the exact package name on fontsource.org, e.g.
-npm install @fontsource/ibm-plex-sans-arabic
+npm install --save-exact tailwindcss@4.3.5 @tailwindcss/vite@4.3.5 @astrojs/sitemap@3.7.8 motion@15.0.4
+# fonts via Fontsource; check the exact package name and version on fontsource.org, e.g.
+npm install --save-exact @fontsource/ibm-plex-sans-arabic@6.0.1
 ```
 
-Read the generated `AGENTS.md` (Astro writes one with version-specific instructions). Preview the built site with `npx astro preview` (it runs in the background in recent Astro versions; stop it with `npx astro preview stop`).
+Then wire Tailwind and the sitemap by hand (this is what `astro add` would write):
+
+```js
+// astro.config.mjs
+import { defineConfig } from 'astro/config';
+import tailwindcss from '@tailwindcss/vite';
+import sitemap from '@astrojs/sitemap';
+
+export default defineConfig({
+  site: 'https://example.com', // the client's final domain
+  vite: { plugins: [tailwindcss()] },
+  integrations: [sitemap()],
+});
+```
+
+Create `src/styles/global.css` starting with `@import "tailwindcss";` and import it in the base layout.
+
+Read the generated `AGENTS.md` (Astro writes one with version-specific instructions). Use the project's own scripts, which run the locally installed Astro: `npm run dev`, `npm run build`, and `npm run preview` to preview the built site (it runs in the background in recent Astro versions; stop it with `npm run astro -- preview stop`).
 
 In `astro.config.mjs` set `site: "https://<final-domain>"` (the sitemap and canonical URLs need it; use a placeholder until the domain is known and note it in AGENTS.md).
 
@@ -147,8 +162,10 @@ Only deploy when the user asks: it publishes the client's site.
 
 | Host | Free tier and commercial use | How |
 |---|---|---|
-| Cloudflare Pages | Free tier usable for commercial sites | Connect the Git repo in the dashboard (build `npm run build`, output `dist`), or `npx wrangler pages deploy dist` |
-| Netlify | Free tier allows commercial sites, with monthly limits | Connect the repo, or `npx netlify deploy --dir=dist --prod` |
+| Cloudflare Pages | Free tier usable for commercial sites | Connect the Git repo in the Cloudflare dashboard (build `npm run build`, output `dist`) |
+| Netlify | Free tier allows commercial sites, with monthly limits | Connect the repo in the Netlify dashboard |
 | Vercel | Hobby (free) plan is for personal, non-commercial use; client work needs Pro | Connect the repo |
+
+Deploy by connecting the Git repository in the host's dashboard, which the user signs in to themselves. Don't run a host's command-line deploy tool: it uses the account credentials stored on the user's machine. If the user wants command-line deploys, let them set it up and run it.
 
 Check current terms on the host's pricing page before recommending; they change. Then point the client's domain via the host's DNS instructions and confirm HTTPS works.

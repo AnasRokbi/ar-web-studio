@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: naja7labs
   homepage: https://naja7labs.com
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # ar-web-studio: an Arabic-first website studio

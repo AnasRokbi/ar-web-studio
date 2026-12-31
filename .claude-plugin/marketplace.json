@@ -1,0 +1,22 @@
+{
+  "name": "ar-web-studio",
+  "owner": {
+    "name": "naja7labs",
+    "url": "https://naja7labs.com"
+  },
+  "plugins": [
+    {
+      "name": "ar-web-studio",
+      "source": "./",
+      "description": "Arabic-first website studio: premium client websites with proper Arabic/RTL and bilingual SEO.",
+      "version": "0.4.0",
+      "category": "design",
+      "tags": [
+        "arabic",
+        "rtl",
+        "website",
+        "astro"
+      ]
+    }
+  ]
+}

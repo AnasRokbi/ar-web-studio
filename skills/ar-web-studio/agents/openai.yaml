@@ -1,0 +1,8 @@
+# Metadata for Codex (ignored by Claude Code)
+interface:
+  display_name: "ar-web-studio"
+  short_description: "Arabic-first premium client websites: native Arabic, RTL, bilingual SEO"
+  brand_color: "#2F5D8A"
+  default_prompt: "Build a website for my client's business"
+policy:
+  allow_implicit_invocation: true

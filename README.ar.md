@@ -68,11 +68,11 @@
 
 </div>
 
-**كمهارة شخصية:** نزّل هذا المستودع (الزر الأخضر **Code** ثم **Download ZIP**)، وفك الضغط، وانسخ المجلد `skills/ar-web-studio` إلى مجلد مهاراتك الشخصية `~/.claude/skills/`. التفاصيل في [توثيق مهارات Claude Code](https://code.claude.com/docs/en/skills).
+**كمهارة شخصية:** نزّل هذا المستودع (الزر الأخضر **Code** ثم **Download ZIP**)، وفك الضغط، وانسخ المجلد `plugins/ar-web-studio/skills/ar-web-studio` إلى مجلد مهاراتك الشخصية `~/.claude/skills/`. التفاصيل في [توثيق مهارات Claude Code](https://code.claude.com/docs/en/skills).
 
 ### OpenAI Codex
 
-نزّل المستودع بالطريقة نفسها، وانسخ المجلد `skills/ar-web-studio` إلى `~/.agents/skills/`، وفي إصدارات Codex الأقدم إلى `~/.codex/skills/`. التفاصيل في [توثيق مهارات Codex](https://developers.openai.com/codex/skills).
+نزّل المستودع بالطريقة نفسها، وانسخ المجلد `plugins/ar-web-studio/skills/ar-web-studio` إلى `~/.agents/skills/`، وفي إصدارات Codex الأقدم إلى `~/.codex/skills/`. التفاصيل في [توثيق مهارات Codex](https://developers.openai.com/codex/skills).
 
 في Codex استدعِ المهارة باسمها `$ar-web-studio`، لأن إصدارات Codex الحديثة تختار المهارات حسب أسمائها لا أوصافها، فذكر الاسم هو الطريقة المضمونة:
 
@@ -109,7 +109,7 @@ Build a bilingual Arabic/English site for a law firm in Dubai
 
 ## الحالة
 
-الإصدار 0.4.1. جُرّبت المهارة من البداية إلى النهاية على نشاطين وهميين، موقع مطعم عربي وموقع عيادة أسنان ثنائي اللغة، وكل مشكلة كشفتها التجربتان أُضيفت إلى المهارة نفسها. الخطوة التالية: ملاحظات من مشاريع عملاء حقيقيين. التفاصيل في [CHANGELOG.md](CHANGELOG.md).
+الإصدار 0.4.2. جُرّبت المهارة من البداية إلى النهاية على نشاطين وهميين، موقع مطعم عربي وموقع عيادة أسنان ثنائي اللغة، وكل مشكلة كشفتها التجربتان أُضيفت إلى المهارة نفسها. الخطوة التالية: ملاحظات من مشاريع عملاء حقيقيين. التفاصيل في [CHANGELOG.md](CHANGELOG.md).
 
 ## المساهمة
 

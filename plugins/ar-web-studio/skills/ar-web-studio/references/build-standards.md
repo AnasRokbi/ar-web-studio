@@ -125,7 +125,7 @@ Keep hovers to colour/shadow/transform transitions in CSS. Avoid scroll-jacking,
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "name": "...",
-  "image": "https://<domain>/og.jpg",
+  "image": "https://<domain>/<share image>",
   "telephone": "+20...",
   "address": {"@type": "PostalAddress", "streetAddress": "...", "addressLocality": "...", "addressCountry": "EG"},
   "geo": {"@type": "GeoCoordinates", "latitude": 0, "longitude": 0},
@@ -152,10 +152,10 @@ Keep hovers to colour/shadow/transform transitions in CSS. Avoid scroll-jacking,
 Build the 1200×630 image as an HTML page (banner-design's approach), reusing the site's fonts from `node_modules/@fontsource*` via `file://` URLs and the hero visual, then capture it with a headless browser if one is installed:
 
 ```bash
-chromium --headless=new --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --virtual-time-budget=3000 --screenshot=og.png file:///<absolute-path-to>/og.html
+chromium --headless=new --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --virtual-time-budget=3000 --screenshot=<output file> file:///<absolute-path-to>/og.html
 ```
-Replace the placeholder with the full path of `og.html` in the project.
-Look at the result before using it (orphaned words, cut-off text), then copy it to `public/og.png`. Keep the source HTML outside `public/` so it isn't published.
+Replace the placeholders with the output file name and the full path of `og.html` in the project.
+Look at the result before using it (orphaned words, cut-off text), then copy it into `public/` and point the `og:image` meta tag at it. Keep the source HTML outside `public/` so it isn't published.
 
 ## 10. Deployment
 

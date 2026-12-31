@@ -61,11 +61,11 @@ It is one [Agent Skills](https://developers.openai.com/codex/skills) folder (`SK
 /plugin install ar-web-studio@ar-web-studio
 ```
 
-**As a personal skill:** download this repository (the green **Code** button, then **Download ZIP**), unzip it, and copy the `skills/ar-web-studio` folder into your personal skills folder `~/.claude/skills/`. See [Claude Code skills](https://code.claude.com/docs/en/skills) for details.
+**As a personal skill:** download this repository (the green **Code** button, then **Download ZIP**), unzip it, and copy the `plugins/ar-web-studio/skills/ar-web-studio` folder into your personal skills folder `~/.claude/skills/`. See [Claude Code skills](https://code.claude.com/docs/en/skills) for details.
 
 ### OpenAI Codex
 
-Download the repository the same way and copy the `skills/ar-web-studio` folder into `~/.agents/skills/` (older Codex versions use `~/.codex/skills/`). See [Codex skills](https://developers.openai.com/codex/skills) for details.
+Download the repository the same way and copy the `plugins/ar-web-studio/skills/ar-web-studio` folder into `~/.agents/skills/` (older Codex versions use `~/.codex/skills/`). See [Codex skills](https://developers.openai.com/codex/skills) for details.
 
 In Codex, start it explicitly with `$ar-web-studio` (recent Codex versions match skills by name rather than description, so mentioning it is the reliable way):
 ```
@@ -94,21 +94,25 @@ Build a bilingual Arabic/English site for a law firm in Dubai
 ## Repository layout
 
 ```
-.claude-plugin/          plugin.json and marketplace.json
-skills/ar-web-studio/
-  SKILL.md               the six-phase workflow and how skills are combined
-  references/
-    intake.md            questions + client questionnaire (Arabic & English)
-    arabic-web.md        Arabic copy, typography, RTL, bidi, digits, regions, bilingual SEO
-    build-standards.md   Astro setup, sections by business type, motion, SEO, OG image, hosting
-    qa-checklist.md      delivery checklist, including bilingual checks
-    project-memory-template.md   AGENTS.md template (shared by Codex and Claude Code)
-  agents/openai.yaml     Codex display metadata (ignored by Claude Code)
+.claude-plugin/marketplace.json    lets Claude Code install the plugin from this repo
+plugins/ar-web-studio/             the plugin itself (what Claude Code and the directory load)
+  .claude-plugin/plugin.json       manifest and listing icon
+  README.md, LICENSE
+  skills/ar-web-studio/
+    SKILL.md                       the six-phase workflow and how skills are combined
+    references/
+      intake.md                    questions + client questionnaire (Arabic & English)
+      arabic-web.md                Arabic copy, typography, RTL, bidi, digits, regions, bilingual SEO
+      build-standards.md           Astro setup, sections by business type, motion, SEO, share image, hosting
+      qa-checklist.md              delivery checklist, including bilingual checks
+      project-memory-template.md   AGENTS.md template (shared by Codex and Claude Code)
+    agents/openai.yaml             Codex display metadata (ignored by Claude Code)
+docs/images/                       pictures for this README (not part of the plugin)
 ```
 
 ## Status
 
-Version 0.4.1. Tested end to end on two fictional builds (an Arabic restaurant site and a bilingual dental clinic site), and every issue those tests found was written back into the skill. Feedback from real client projects is the next step. See [CHANGELOG.md](CHANGELOG.md).
+Version 0.4.2. Tested end to end on two fictional builds (an Arabic restaurant site and a bilingual dental clinic site), and every issue those tests found was written back into the skill. Feedback from real client projects is the next step. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Contributing
 

@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: naja7labs
   homepage: https://naja7labs.com
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # ar-web-studio: an Arabic-first website studio
@@ -94,7 +94,7 @@ Follow `references/build-standards.md` for the stack, commands and details, and 
 
 ## Phase 5: See it, critique it, fix it
 
-Run the dev server and look at the site at **375px** and **1280px** widths, in each language. Use a browser tool if your environment has one; otherwise take screenshots with a headless browser and look at them, e.g. `chromium --headless=new --hide-scrollbars --window-size=375,812 --screenshot=m.png http://127.0.0.1:4321/`. Check the hero, the sticky goal button, every link and form, the map, RTL mirroring and bidi (phone numbers, prices). If a critique skill is installed (frontend-design or similar), run its critique against your screenshots; otherwise critique against the brief yourself. Fix what you find before reporting; screenshots of your own review beat assurances. Stop the dev server when done so it doesn't keep using the machine.
+Run the dev server and look at the site at **375px** and **1280px** widths, in each language. Use a browser tool if your environment has one; otherwise take screenshots with a headless browser and look at them, e.g. `chromium --headless=new --hide-scrollbars --window-size=375,812 --screenshot=<output file> http://127.0.0.1:4321/`. Check the hero, the sticky goal button, every link and form, the map, RTL mirroring and bidi (phone numbers, prices). If a critique skill is installed (frontend-design or similar), run its critique against your screenshots; otherwise critique against the brief yourself. Fix what you find before reporting; screenshots of your own review beat assurances. Stop the dev server when done so it doesn't keep using the machine.
 
 ## Phase 6: QA and handover
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.2 (2026-12-31)
+
+- The plugin moved to `plugins/ar-web-studio/` with its own short README and LICENSE, so the README pictures stay outside it (Anthropic's directory accepts no images in a new plugin other than its icon). The Claude Code install commands are unchanged.
+- The skill text no longer names image files; share-image steps use placeholders.
+
 ## 0.4.1 (2026-12-31)
 
 - Pinned every package in the setup commands (create-astro, Tailwind, sitemap, motion, Fontsource) for reproducible builds; Tailwind and the sitemap are now wired by hand instead of `astro add`.

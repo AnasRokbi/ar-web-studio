@@ -34,7 +34,7 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://example.com', // the client's final domain
+  site: 'https://<final-domain>', // the client's final domain
   vite: { plugins: [tailwindcss()] },
   integrations: [sitemap()],
 });
@@ -152,8 +152,9 @@ Keep hovers to colour/shadow/transform transitions in CSS. Avoid scroll-jacking,
 Build the 1200×630 image as an HTML page (banner-design's approach), reusing the site's fonts from `node_modules/@fontsource*` via `file://` URLs and the hero visual, then capture it with a headless browser if one is installed:
 
 ```bash
-chromium --headless=new --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --virtual-time-budget=3000 --screenshot=og.png file://$PWD/og.html
+chromium --headless=new --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --virtual-time-budget=3000 --screenshot=og.png file:///<absolute-path-to>/og.html
 ```
+Replace the placeholder with the full path of `og.html` in the project.
 Look at the result before using it (orphaned words, cut-off text), then copy it to `public/og.png`. Keep the source HTML outside `public/` so it isn't published.
 
 ## 10. Deployment

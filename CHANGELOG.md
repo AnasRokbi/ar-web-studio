@@ -7,6 +7,8 @@
 - ui-ux-pro-max is located from its own skill instructions instead of searching agent config folders (which also hold login files).
 - Added a plugin icon for the directory listing.
 - The social preview source HTML moved from the repository to the v0.4.1 release assets.
+- Manual install instructions now point to the official Claude Code and Codex skills docs instead of showing download commands.
+- The Open Graph screenshot command uses a path placeholder instead of an environment variable.
 - Deployment goes through the host's dashboard; the skill no longer runs command-line deploy tools that sign in with the user's saved accounts.
 
 ## 0.4.0 (2026-12-31)

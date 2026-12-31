@@ -61,19 +61,11 @@ It is one [Agent Skills](https://developers.openai.com/codex/skills) folder (`SK
 /plugin install ar-web-studio@ar-web-studio
 ```
 
-**As a personal skill** (manual copy)
-```bash
-git clone https://github.com/AnasRokbi/ar-web-studio.git
-mkdir -p ~/.claude/skills && cp -r ar-web-studio/skills/ar-web-studio ~/.claude/skills/
-```
+**As a personal skill:** download this repository (the green **Code** button, then **Download ZIP**), unzip it, and copy the `skills/ar-web-studio` folder into your personal skills folder `~/.claude/skills/`. See [Claude Code skills](https://code.claude.com/docs/en/skills) for details.
 
 ### OpenAI Codex
 
-```bash
-git clone https://github.com/AnasRokbi/ar-web-studio.git
-mkdir -p ~/.agents/skills && cp -r ar-web-studio/skills/ar-web-studio ~/.agents/skills/
-```
-Older Codex versions read personal skills from `~/.codex/skills` instead. You can also ask Codex's built-in installer: `$skill-installer install the skill at https://github.com/AnasRokbi/ar-web-studio/tree/main/skills/ar-web-studio`.
+Download the repository the same way and copy the `skills/ar-web-studio` folder into `~/.agents/skills/` (older Codex versions use `~/.codex/skills/`). See [Codex skills](https://developers.openai.com/codex/skills) for details.
 
 In Codex, start it explicitly with `$ar-web-studio` (recent Codex versions match skills by name rather than description, so mentioning it is the reliable way):
 ```

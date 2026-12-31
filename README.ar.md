@@ -68,37 +68,11 @@
 
 </div>
 
-**كمهارة شخصية** (نسخ يدوي)
-
-<div dir="ltr">
-
-```bash
-git clone https://github.com/AnasRokbi/ar-web-studio.git
-mkdir -p ~/.claude/skills && cp -r ar-web-studio/skills/ar-web-studio ~/.claude/skills/
-```
-
-</div>
+**كمهارة شخصية:** نزّل هذا المستودع (الزر الأخضر **Code** ثم **Download ZIP**)، وفك الضغط، وانسخ المجلد `skills/ar-web-studio` إلى مجلد مهاراتك الشخصية `~/.claude/skills/`. التفاصيل في [توثيق مهارات Claude Code](https://code.claude.com/docs/en/skills).
 
 ### OpenAI Codex
 
-<div dir="ltr">
-
-```bash
-git clone https://github.com/AnasRokbi/ar-web-studio.git
-mkdir -p ~/.agents/skills && cp -r ar-web-studio/skills/ar-web-studio ~/.agents/skills/
-```
-
-</div>
-
-إصدارات Codex الأقدم تقرأ المهارات الشخصية من `~/.codex/skills` بدلاً من ذلك. ويمكنك أيضاً أن تطلب من أداة التثبيت المدمجة في Codex:
-
-<div dir="ltr">
-
-```
-$skill-installer install the skill at https://github.com/AnasRokbi/ar-web-studio/tree/main/skills/ar-web-studio
-```
-
-</div>
+نزّل المستودع بالطريقة نفسها، وانسخ المجلد `skills/ar-web-studio` إلى `~/.agents/skills/`، وفي إصدارات Codex الأقدم إلى `~/.codex/skills/`. التفاصيل في [توثيق مهارات Codex](https://developers.openai.com/codex/skills).
 
 في Codex استدعِ المهارة باسمها `$ar-web-studio`، لأن إصدارات Codex الحديثة تختار المهارات حسب أسمائها لا أوصافها، فذكر الاسم هو الطريقة المضمونة:
 

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!-- Source of docs/images/social-preview.png (1280x640, GitHub social preview).
+     Render from this folder with headless Chromium:
+     chromium --headless=new --hide-scrollbars --allow-file-access-from-files --window-size=1280,640 --virtual-time-budget=5000 --screenshot=../images/social-preview.png "file://$PWD/social-preview.html" -->
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@500;600&display=block" rel="stylesheet">
+<style>
+:root{--bg:#210F37;--cyan:#26C6DA;--gold:#E2B74C;--white:#fff;--muted:#B9AECB;--line:rgba(255,255,255,.08)}
+*{margin:0;box-sizing:border-box}
+html,body{width:1280px;height:640px;overflow:hidden}
+body{background:var(--bg);color:var(--white);font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",sans-serif;position:relative;
+ background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;background-position:-1px -1px}
+body::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 85% 40%,rgba(38,198,218,.14),transparent 70%),linear-gradient(transparent 70%,rgba(33,15,55,.9));pointer-events:none}
+.wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 450px;gap:56px;padding:44px 72px 0;height:500px;align-items:center}
+.kicker{font:500 20px/1 "IBM Plex Mono",monospace;color:var(--cyan);direction:ltr;text-align:right;letter-spacing:.02em;margin-bottom:26px}
+h1{font-weight:700;font-size:84px;line-height:1.15}
+h1 span{color:var(--cyan)}
+p.sub{margin-top:24px;font-size:26px;line-height:1.65;color:var(--muted);white-space:nowrap}
+p.sub b{color:var(--white);font-weight:600}
+/* browser mock, laid out RTL */
+.mock{background:#2C1748;border:1px solid rgba(255,255,255,.14);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.bar{height:40px;display:flex;align-items:center;gap:8px;padding:0 16px;background:#341C54;direction:ltr}
+.bar i{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.22)}
+.bar .url{margin-inline-start:14px;flex:1;height:20px;border-radius:6px;background:rgba(255,255,255,.08)}
+.page{padding:26px 28px 30px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.logo{font-weight:700;font-size:22px}
+.links{display:flex;gap:14px}.links s{display:block;width:44px;height:8px;border-radius:4px;background:rgba(255,255,255,.22);text-decoration:none}
+.hl{font-weight:700;font-size:34px;line-height:1.35;margin-bottom:14px}
+.ln{height:10px;border-radius:5px;background:rgba(255,255,255,.16);margin-bottom:10px}
+.cta{margin-top:24px;display:flex;gap:12px}
+.btn{background:var(--gold);color:var(--bg);font-weight:700;font-size:18px;padding:10px 20px;border-radius:999px}
+.btn2{border:1.5px solid rgba(255,255,255,.4);font-size:18px;padding:9px 18px;border-radius:999px;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.cards div{height:46px;border-radius:10px;background:rgba(38,198,218,.12);border:1px solid rgba(38,198,218,.25)}
+.arrow{position:absolute;top:-34px;left:0;font:500 16px "IBM Plex Mono",monospace;color:var(--gold);direction:ltr}
+.mockbox{position:relative}
+/* footer strip */
+.foot{position:absolute;z-index:1;left:72px;right:72px;bottom:40px;display:flex;justify-content:space-between;align-items:center;direction:ltr}
+.brand{display:flex;align-items:center;gap:16px;font:600 26px "IBM Plex Sans",sans-serif}
+.brand img{width:56px;height:56px;border-radius:13px;box-shadow:0 0 0 1px rgba(255,255,255,.22)}
+.brand small{display:block;font:500 17px "IBM Plex Mono",monospace;color:var(--muted);margin-top:2px}
+.chips{display:flex;gap:10px}
+.chip{font:500 18px "IBM Plex Sans",sans-serif;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.22);color:#E9E3F2}
+.chip.hot{border-color:var(--cyan);color:var(--cyan)}
+</style></head><body>
+<div class="wrap">
+  <div>
+    <div class="kicker">ar-web-studio / agent skill</div>
+    <h1>استوديو مواقع<br><span>عربي أولاً</span></h1>
+    <p class="sub">مهارة لـ <b>Claude Code</b> و<b>Codex</b> تبني مواقع العملاء<br>بعربية أصيلة، واتجاه صحيح، وسيو بلغتين.</p>
+  </div>
+  <div class="mockbox">
+    <div class="mock">
+      <div class="bar"><i></i><i></i><i></i><div class="url"></div></div>
+      <div class="page">
+        <div class="nav"><div class="logo">بيت الزعتر</div><div class="links"><s></s><s></s><s></s></div></div>
+        <div class="hl">مناقيش على الصاج<br>كل صباح</div>
+        <div class="ln" style="width:88%"></div><div class="ln" style="width:64%"></div>
+        <div class="cta"><div class="btn">اطلب على واتساب</div><div class="btn2">القائمة</div></div>
+        <div class="cards"><div></div><div></div><div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="foot">
+  <div class="brand"><img src="../images/naja7labs-logo.png" alt=""><div>naja7labs<small>naja7labs.com</small></div></div>
+  <div class="chips"><span class="chip hot">RTL</span><span class="chip">Bilingual SEO</span><span class="chip">Astro + Tailwind</span><span class="chip">Claude Code</span><span class="chip">Codex</span></div>
+</div>
+</body></html>

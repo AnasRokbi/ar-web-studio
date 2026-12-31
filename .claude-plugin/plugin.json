@@ -2,6 +2,7 @@
   "name": "ar-web-studio",
   "version": "0.4.1",
   "description": "Arabic-first website studio for Claude Code and Codex: interviews for a client's business facts, combines your installed design skills, and builds a premium Astro + Tailwind marketing site with proper Arabic/RTL, bilingual SEO and a delivery QA checklist.",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "naja7labs",
     "url": "https://naja7labs.com"

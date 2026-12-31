@@ -56,9 +56,9 @@ Designing before you know the business produces a generic site, and generic site
 
 ## Phase 3: Design direction, approved before building
 
-**With ui-ux-pro-max:** find its script and generate a design system from the business type, region and mood words. Don't put private client data (phone numbers, addresses) into queries.
+**With ui-ux-pro-max:** load that skill first; its instructions name its base directory, and its search script is `scripts/search.py` inside it. Use that exact path rather than searching the home folder (agent config folders also hold login files). Generate a design system from the business type, region and mood words. Don't put private client data (phone numbers, addresses) into queries.
 ```bash
-UUPM=$(find ~/.claude ~/.agents ~/.codex .claude .agents -path '*ui-ux-pro-max/scripts/search.py' 2>/dev/null | head -1)
+UUPM="<ui-ux-pro-max base directory>/scripts/search.py"
 python3 "$UUPM" "<business type> <region> <3 mood words>" --design-system -p "<Business name>"
 python3 "$UUPM" "<business type> <mood>" --domain style --rtl   # RTL check: --rtl does not work with --design-system
 python3 "$UUPM" "arabic <mood>" --domain google-fonts        # Arabic typefaces
